@@ -1,0 +1,78 @@
+{
+ "status": "ok",
+ "generated_at": "2026-11-29T08:14+01:00",
+ "activity_id": "i215694033",
+ "activity": {
+  "id": "i215694033",
+  "date": "2026-11-28",
+  "start_local": "2026-11-28T06:13:56",
+  "sport": "conditioning",
+  "type": "WeightTraining",
+  "name": "Strength",
+  "moving_min": "45"
+ },
+ "breakdown": {
+  "kind": "unplanned",
+  "sport": "conditioning",
+  "type": "WeightTraining",
+  "name": "Strength",
+  "moving_min": 45.0,
+  "hr_load": 9.0,
+  "avg_hr": 103.0,
+  "review": "",
+  "np_w": null,
+  "intensity": 0.35,
+  "tss": 9.0,
+  "hr_drift_pct": null,
+  "grind_load": {
+   "source": "hr stream",
+   "efforts": 0,
+   "work_min": 0.0,
+   "efforts_85": 0
+  },
+  "power_curve": {}
+ },
+ "fitness": {
+  "session_load": 9.0,
+  "load_source": "hr",
+  "grind_correction": 0.0,
+  "before": {
+   "ctl": 28.9,
+   "atl": 11.3,
+   "form": 17.5
+  },
+  "after": {
+   "ctl": 29.1,
+   "atl": 12.5,
+   "form": 16.5
+  },
+  "projections": {
+   "form_tomorrow": 16.5,
+   "next_key_session": null
+  },
+  "week": {
+   "start": "2026-11-23",
+   "label": "athx",
+   "done_tss": 109,
+   "band": [
+    300.0,
+    450.0
+   ],
+   "share_pct": [
+    24,
+    36
+   ]
+  }
+ },
+ "projections": {
+  "form_tomorrow": 16.5,
+  "next_key_session": null
+ },
+ "bests": [],
+ "bests_since": "2026-10-25",
+ "anchor_flags": [],
+ "files": {
+  "json": "analysis/2026-11-28-i215694033.json",
+  "md": "analysis/2026-11-28-i215694033.md"
+ }
+}
