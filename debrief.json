@@ -1,12 +1,12 @@
 {
- "date": "2026-11-27",
- "verdict": "Unplanned: conditioning 69 min.",
+ "date": "2026-11-28",
+ "verdict": "Unplanned: conditioning 45 min.",
  "note_for_today": "Rest today.",
  "context": {
-  "readiness": "green",
-  "readiness_reason": "green: HRV 44 >= 31.2 (baseline 44.9 - 1 SD 13.7); resting HR 56 <= 61.1 (baseline 56.1 + 5); sleep 8.12 h >= 6",
-  "sleep_h": 8.12,
-  "load_done": 11,
+  "readiness": "red",
+  "readiness_reason": "red: HRV 37 >= 30.9 (baseline 44.3 - 1 SD 13.3); resting HR 56 <= 61.3 (baseline 56.3 + 5); sleep 3.32 h < 6",
+  "sleep_h": 3.32,
+  "load_done": 9,
   "load_planned": 0
  },
  "items": [
@@ -15,13 +15,13 @@
    "sport": "conditioning",
    "type": "WeightTraining",
    "name": "Strength",
-   "moving_min": 69.0,
-   "hr_load": 11.0,
-   "avg_hr": 96.0,
+   "moving_min": 45.0,
+   "hr_load": 9.0,
+   "avg_hr": 103.0,
    "review": "",
    "np_w": null,
-   "intensity": 0.31,
-   "tss": 11.0,
+   "intensity": 0.35,
+   "tss": 9.0,
    "hr_drift_pct": null,
    "grind_load": {
     "source": "hr stream",

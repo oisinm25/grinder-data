@@ -1,0 +1,52 @@
+# daily 2026-11-29: 9 ok; provisional (no sleep yet)
+
+## [ok     ] ingest    5 activities (conditioning 2, other 2, bike 1), 15 wellness days, 27 strength sets
+Ingest 2026-11-15 to 2026-11-29
+Activities: 5 (conditioning 2, other 2, bike 1) -> derived/activities.csv (38 rows total)
+Zones: 5 activities (streams 5) -> derived/zones.csv
+Wellness: 15 days in range -> derived/wellness.csv (81 rows incl. baseline)
+  latest 2026-11-28: resting HR 56 bpm, HRV 37 ms, sleep 3.32 h (score 42), CTL 24.5 / ATL 12.5 (form 12)
+  readiness red: HRV 37 >= 30.9 (baseline 44.3 - 1 SD 13.3); resting HR 56 <= 61.3 (baseline 56.3 + 5); sleep 3.32 h < 6
+Strength: 27 sets from training/logs/strength.csv -> derived/strength.csv
+Heavy reps: 9 reps at >= 90% e1RM in 16 sets -> derived/heavy_reps.csv
+  bench_press        2026-11-02  100 kg x 9 @ RPE 9  (top)  e1RM 133.3 kg
+  bench_pull         2026-11-05  70 kg x 8  (work)  e1RM 88.7 kg
+  trap_bar_deadlift  2026-11-04  175 kg x 5  (top)  e1RM 204.2 kg
+
+## [ok     ] readiness no call for 2026-11-29 yet (no HRV or resting HR synced); provisional
+no call for 2026-11-29 yet (no HRV or resting HR synced); provisional
+
+## [ok     ] prescribe no strength sessions between 2026-11-29 and 2026-12-05
+no strength sessions between 2026-11-29 and 2026-12-05
+
+## [ok     ] publish   intervals.icu: no changes (0 events unchanged)
+Publish 2026-11-29 to 2026-12-05: 0 sessions
+Files: 0 in exports/workouts (.fit for endurance, .zwo for bike)
+intervals.icu: no changes (0 events unchanged)
+
+## [ok     ] review    Day Sat 2026-11-28: nothing planned
+Day Sat 2026-11-28: nothing planned
+Wrote 0 grades to derived/compliance.csv
+
+## [ok     ] weekly    Week 2026-11-23 to 2026-11-29  athx /; flags: load: 109 TSS done, under the 300-450 target (advisory: targets provisional); recovery: 3 red days; recovery: 7-day HRV 36 is 24% under its 28-day baseline 48; recovery: 7-day resting HR 58 is 3 bpm over its baseline 55
+Week 2026-11-23 to 2026-11-29  athx / 
+Load: 0 TSS planned, 109 done (target 300-450)
+Sessions: none graded
+Strength: none graded
+Recovery: green 3, amber 0, red 3, no call 1; HRV 7d 36.5 vs 28d 47.9; resting HR 7d 58.2 vs 28d 55.1; CTL 23.9 / ATL 10.8 (form 13.1)
+Bench: e1RM 133.3 vs line 132.5 (+0.8 kg)
+Flags:
+  - load: 109 TSS done, under the 300-450 target (advisory: targets provisional)
+  - recovery: 3 red days
+  - recovery: 7-day HRV 36 is 24% under its 28-day baseline 48
+  - recovery: 7-day resting HR 58 is 3 bpm over its baseline 55
+Wrote 0 grades to derived/compliance.csv and the week to derived/weekly.csv and derived/week.md
+
+## [ok     ] debrief   wrote debrief.md and debrief.json: Unplanned: conditioning 45 min.
+wrote debrief.md and debrief.json: Unplanned: conditioning 45 min.
+
+## [ok     ] brief     wrote today.md and today.json: provisional, 0 sessions, readiness no call
+wrote today.md and today.json: provisional, 0 sessions, readiness no call
+
+## [ok     ] dashboard wrote dashboard.json, dashboard.html, email/ (4 charts): CTL 28.4, form 17.5
+wrote dashboard.json, dashboard.html, email/ (4 charts): CTL 28.4, form 17.5
