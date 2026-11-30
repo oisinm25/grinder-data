@@ -1,6 +1,6 @@
 # Pedestal brief: Mon 30 Nov 2026
 
-*Status: provisional (no sleep yet) · generated 2026-11-30 06:37*
+*Status: provisional (no sleep yet) · generated 2026-11-30 06:49*
 
 **Readiness: no call**: no call: no HRV; no resting HR; no sleep
 
