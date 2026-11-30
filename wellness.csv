@@ -79,4 +79,5 @@ date,readiness,readiness_reason,resting_hr,hrv,hrv_sdnn,sleep_h,sleep_score,slee
 2026-11-26,red,red: HRV 30 < 32.3 (baseline 46.1 - 1 SD 13.9); resting HR 61 > 60.8 (baseline 55.8 + 5); sleep 5 h < 6,61,30,,5,59,4,,,25.7,13.3,12.3,,,,,,,13916,46.1,13.9,55.8
 2026-11-27,green,green: HRV 44 >= 31.2 (baseline 44.9 - 1 SD 13.7); resting HR 56 <= 61.1 (baseline 56.1 + 5); sleep 8.12 h >= 6,56,44,,8.12,86,2,,,25,13,12.1,,,,,,,10922,44.9,13.7,56.1
 2026-11-28,red,red: HRV 37 >= 30.9 (baseline 44.3 - 1 SD 13.3); resting HR 56 <= 61.3 (baseline 56.3 + 5); sleep 3.32 h < 6,56,37,,3.32,42,4,,,24.5,12.5,12,,,,,,,12565,44.3,13.3,56.3
-2026-11-29,,no call: no HRV; no resting HR; no sleep,,,,,,,,,23.9,10.8,13.1,,,,,,,,42.9,12.1,56.5
+2026-11-29,green,green: HRV 57 >= 30.8 (baseline 42.9 - 1 SD 12.1); resting HR 57 <= 61.5 (baseline 56.5 + 5); sleep 7.73 h >= 6,57,57,,7.73,79,3,,,23.9,10.8,13.1,,,,,,,5050,42.9,12.1,56.5
+2026-11-30,,no call: no HRV; no resting HR; no sleep,,,,,,,,,23.3,9.4,14,,,,,,,,42.6,11.5,56.7

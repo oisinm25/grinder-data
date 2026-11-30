@@ -1,11 +1,7 @@
-# Debrief: Sat 28 Nov 2026
+# Debrief: Sun 29 Nov 2026
 
-**Unplanned: conditioning 45 min.**
+**Rest day, as planned.**
 
 Note for today: Rest today.
 
-readiness red · sleep 3.32 h · load 9 of 0 planned TSS
-
-## Unplanned: Strength (conditioning)
-45 min · IF 0.35 · TSS 9 · HR load 9 · avg HR 103
-Grind Load: 0 efforts, 0 work min, 0 at >= 85% LTHR (hr stream)
+readiness green · sleep 7.73 h · load 0 of 0 planned TSS
