@@ -1,78 +1,78 @@
 {
  "status": "ok",
- "generated_at": "2026-12-01T08:15+01:00",
- "activity_id": "i215694033",
+ "generated_at": "2026-12-02T08:14+01:00",
+ "activity_id": "i217148555",
  "activity": {
-  "id": "i215694033",
-  "date": "2026-11-28",
-  "start_local": "2026-11-28T06:13:56",
+  "id": "i217148555",
+  "date": "2026-12-01",
+  "start_local": "2026-12-01T16:11:06",
   "sport": "conditioning",
   "type": "WeightTraining",
   "name": "Strength",
-  "moving_min": "45"
+  "moving_min": "67.3"
  },
  "breakdown": {
   "kind": "unplanned",
   "sport": "conditioning",
   "type": "WeightTraining",
   "name": "Strength",
-  "moving_min": 45.0,
-  "hr_load": 9.0,
-  "avg_hr": 103.0,
+  "moving_min": 67.3,
+  "hr_load": 18.0,
+  "avg_hr": 110.0,
   "review": "",
   "np_w": null,
-  "intensity": 0.35,
-  "tss": 9.0,
+  "intensity": 0.4,
+  "tss": 18.0,
   "hr_drift_pct": null,
   "grind_load": {
    "source": "hr stream",
-   "efforts": 0,
-   "work_min": 0.0,
+   "efforts": 8,
+   "work_min": 9.4,
    "efforts_85": 0
   },
   "power_curve": {}
  },
  "fitness": {
-  "session_load": 9.0,
+  "session_load": 18.0,
   "load_source": "hr",
   "grind_correction": 0.0,
   "before": {
-   "ctl": 28.9,
-   "atl": 11.3,
-   "form": 17.5
+   "ctl": 27.6,
+   "atl": 11.0,
+   "form": 16.6
   },
   "after": {
-   "ctl": 29.1,
-   "atl": 12.5,
-   "form": 16.5
+   "ctl": 28.0,
+   "atl": 13.4,
+   "form": 14.6
   },
   "projections": {
-   "form_tomorrow": 16.5,
+   "form_tomorrow": 14.6,
    "next_key_session": null
   },
   "week": {
-   "start": "2026-11-23",
-   "label": "athx",
-   "done_tss": 109,
+   "start": "2026-11-30",
+   "label": "recover",
+   "done_tss": 39,
    "band": [
-    300.0,
-    450.0
+    250.0,
+    350.0
    ],
    "share_pct": [
-    24,
-    36
+    11,
+    16
    ]
   }
  },
  "projections": {
-  "form_tomorrow": 16.5,
+  "form_tomorrow": 14.6,
   "next_key_session": null
  },
  "bests": [],
  "bests_since": "2026-10-25",
  "anchor_flags": [],
  "files": {
-  "json": "analysis/2026-11-28-i215694033.json",
-  "md": "analysis/2026-11-28-i215694033.md"
+  "json": "analysis/2026-12-01-i217148555.json",
+  "md": "analysis/2026-12-01-i217148555.md"
  }
 }
