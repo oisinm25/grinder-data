@@ -1,11 +1,11 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "status": "provisional",
  "status_reason": "no sleep yet",
- "generated_at": "2026-12-02T08:13+01:00",
+ "generated_at": "2026-12-03T08:14+01:00",
  "readiness": {
   "colour": null,
-  "reason": "no call: no HRV; resting HR 61 <= 61.9 (baseline 56.9 + 5); no sleep"
+  "reason": "no call: no HRV; resting HR 61 <= 62.2 (baseline 57.2 + 5); no sleep"
  },
  "block": {
   "id": "recover",
@@ -16,19 +16,19 @@
  "sessions": [],
  "moved_away": [],
  "yesterday": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "grades": [],
   "status": "rest day"
  },
  "debrief": {
-  "date": "2026-12-01",
-  "verdict": "Unplanned: other 124 min, conditioning 67 min.",
+  "date": "2026-12-02",
+  "verdict": "Unplanned: other 124 min.",
   "note_for_today": "Rest today.",
   "context": {
-   "readiness": "green",
-   "readiness_reason": "green: HRV 36 >= 31.1 (baseline 42.9 - 1 SD 11.8); resting HR 61 <= 61.6 (baseline 56.6 + 5); sleep 7.48 h >= 6",
-   "sleep_h": 7.48,
-   "load_done": 39,
+   "readiness": "amber",
+   "readiness_reason": "amber: HRV 24 < 30.8 (baseline 41.8 - 1 SD 11.0); resting HR 59 <= 61.9 (baseline 56.9 + 5); sleep 6.98 h >= 6",
+   "sleep_h": 6.98,
+   "load_done": 26,
    "load_planned": 0
   },
   "items": [
@@ -36,35 +36,15 @@
     "kind": "unplanned",
     "sport": "other",
     "type": "WaterSport",
-    "name": "Sailing",
-    "moving_min": 123.5,
-    "hr_load": 21.0,
-    "avg_hr": 98.0,
+    "name": "Hollywood Sailing",
+    "moving_min": 123.8,
+    "hr_load": 26.0,
+    "avg_hr": 102.0,
     "review": "",
     "np_w": null,
-    "intensity": 0.32,
-    "tss": 21.0,
+    "intensity": 0.35,
+    "tss": 26.0,
     "hr_drift_pct": null
-   },
-   {
-    "kind": "unplanned",
-    "sport": "conditioning",
-    "type": "WeightTraining",
-    "name": "Strength",
-    "moving_min": 67.3,
-    "hr_load": 18.0,
-    "avg_hr": 110.0,
-    "review": "",
-    "np_w": null,
-    "intensity": 0.4,
-    "tss": 18.0,
-    "hr_drift_pct": null,
-    "grind_load": {
-     "source": "hr stream",
-     "efforts": 8,
-     "work_min": 9.4,
-     "efforts_85": 0
-    }
    }
   ],
   "problems": []
