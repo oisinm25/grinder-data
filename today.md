@@ -1,23 +1,23 @@
-# Pedestal brief: Thu 3 Dec 2026
+# Pedestal brief: Fri 4 Dec 2026
 
-*Status: provisional (no sleep yet) · generated 2026-12-03 08:14*
+*Status: provisional (no sleep yet) · generated 2026-12-04 06:43*
 
-**Readiness: no call**: no call: no HRV; resting HR 61 <= 62.2 (baseline 57.2 + 5); no sleep
+**Readiness: no call**: no call: no HRV; resting HR 61 <= 62.4 (baseline 57.4 + 5); no sleep
 
 Recover
 
 Design pending: no sessions planned yet.
 
-## Yesterday's debrief: Wed 2 Dec 2026
+## Yesterday's debrief: Thu 3 Dec 2026
 
-**Unplanned: other 124 min.**
+**Unplanned: other 132 min.**
 
 Note for today: Rest today.
 
-readiness amber · sleep 6.98 h · load 26 of 0 planned TSS
+readiness green · sleep 7.9 h · load 24 of 0 planned TSS
 
 ### Unplanned: Hollywood Sailing (other)
-124 min · IF 0.35 · TSS 26 · HR load 26 · avg HR 102
+132 min · IF 0.33 · TSS 24 · HR load 24 · avg HR 97
 
 ## Flags (review of the week ending Sun 29 Nov)
 - load: 109 TSS done, under the 300-450 target (advisory: targets provisional)

@@ -1,10 +1,10 @@
-# Debrief: Wed 2 Dec 2026
+# Debrief: Thu 3 Dec 2026
 
-**Unplanned: other 124 min.**
+**Unplanned: other 132 min.**
 
 Note for today: Rest today.
 
-readiness amber · sleep 6.98 h · load 26 of 0 planned TSS
+readiness green · sleep 7.9 h · load 24 of 0 planned TSS
 
 ## Unplanned: Hollywood Sailing (other)
-124 min · IF 0.35 · TSS 26 · HR load 26 · avg HR 102
+132 min · IF 0.33 · TSS 24 · HR load 24 · avg HR 97
