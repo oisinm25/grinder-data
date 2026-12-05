@@ -1,72 +1,72 @@
 {
  "status": "ok",
- "generated_at": "2026-12-04T08:15+01:00",
- "activity_id": "i217914033",
+ "generated_at": "2026-12-05T08:14+01:00",
+ "activity_id": "i218340553",
  "activity": {
-  "id": "i217914033",
-  "date": "2026-12-03",
-  "start_local": "2026-12-03T10:54:09",
+  "id": "i218340553",
+  "date": "2026-12-04",
+  "start_local": "2026-12-04T08:17:10",
   "sport": "other",
   "type": "WaterSport",
-  "name": "Hollywood Sailing",
-  "moving_min": "131.5"
+  "name": "Sailing",
+  "moving_min": "262.4"
  },
  "breakdown": {
   "kind": "unplanned",
   "sport": "other",
   "type": "WaterSport",
-  "name": "Hollywood Sailing",
-  "moving_min": 131.5,
-  "hr_load": 24.0,
-  "avg_hr": 97.0,
+  "name": "Sailing",
+  "moving_min": 262.4,
+  "hr_load": 35.0,
+  "avg_hr": 92.0,
   "review": "",
   "np_w": null,
-  "intensity": 0.33,
-  "tss": 24.0,
+  "intensity": 0.28,
+  "tss": 35.0,
   "hr_drift_pct": null,
   "power_curve": {}
  },
  "fitness": {
-  "session_load": 24.0,
+  "session_load": 35.0,
   "load_source": "hr",
   "grind_correction": 0.0,
   "before": {
-   "ctl": 27.3,
-   "atl": 13.0,
-   "form": 14.2
+   "ctl": 27.2,
+   "atl": 14.1,
+   "form": 13.1
   },
   "after": {
-   "ctl": 27.8,
-   "atl": 16.2,
-   "form": 11.6
+   "ctl": 28.0,
+   "atl": 18.7,
+   "form": 9.3
   },
   "projections": {
-   "form_tomorrow": 11.6,
+   "form_tomorrow": 9.3,
    "next_key_session": null
   },
   "week": {
    "start": "2026-11-30",
    "label": "recover",
-   "done_tss": 89,
+   "done_tss": 124,
    "band": [
     250.0,
     350.0
    ],
    "share_pct": [
-    25,
-    36
+    35,
+    50
    ]
   }
  },
  "projections": {
-  "form_tomorrow": 11.6,
+  "form_tomorrow": 9.3,
   "next_key_session": null
  },
  "bests": [],
  "bests_since": "2026-10-25",
  "anchor_flags": [],
  "files": {
-  "json": "analysis/2026-12-03-i217914033.json",
-  "md": "analysis/2026-12-03-i217914033.md"
+  "json": "analysis/2026-12-04-i218340553.json",
+  "md": "analysis/2026-12-04-i218340553.md"
  }
 }
