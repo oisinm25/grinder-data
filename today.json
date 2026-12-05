@@ -1,11 +1,11 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "status": "provisional",
  "status_reason": "no sleep yet",
- "generated_at": "2026-12-04T08:14+01:00",
+ "generated_at": "2026-12-05T08:14+01:00",
  "readiness": {
   "colour": null,
-  "reason": "no call: no HRV; resting HR 61 <= 62.4 (baseline 57.4 + 5); no sleep"
+  "reason": "no call: no HRV; no resting HR; no sleep"
  },
  "block": {
   "id": "recover",
@@ -16,19 +16,19 @@
  "sessions": [],
  "moved_away": [],
  "yesterday": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "grades": [],
   "status": "rest day"
  },
  "debrief": {
-  "date": "2026-12-03",
-  "verdict": "Unplanned: other 132 min.",
+  "date": "2026-12-04",
+  "verdict": "Unplanned: other 262 min.",
   "note_for_today": "Rest today.",
   "context": {
-   "readiness": "green",
-   "readiness_reason": "green: HRV 40 >= 29.9 (baseline 40.2 - 1 SD 10.3); resting HR 59 <= 62.2 (baseline 57.2 + 5); sleep 7.9 h >= 6",
-   "sleep_h": 7.9,
-   "load_done": 24,
+   "readiness": "red",
+   "readiness_reason": "red: HRV 19 < 29.7 (baseline 39.7 - 1 SD 10.0); resting HR 61 <= 62.4 (baseline 57.4 + 5); sleep 5.18 h < 6",
+   "sleep_h": 5.18,
+   "load_done": 35,
    "load_planned": 0
   },
   "items": [
@@ -36,14 +36,14 @@
     "kind": "unplanned",
     "sport": "other",
     "type": "WaterSport",
-    "name": "Hollywood Sailing",
-    "moving_min": 131.5,
-    "hr_load": 24.0,
-    "avg_hr": 97.0,
+    "name": "Sailing",
+    "moving_min": 262.4,
+    "hr_load": 35.0,
+    "avg_hr": 92.0,
     "review": "",
     "np_w": null,
-    "intensity": 0.33,
-    "tss": 24.0,
+    "intensity": 0.28,
+    "tss": 35.0,
     "hr_drift_pct": null
    }
   ],
